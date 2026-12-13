@@ -22,7 +22,7 @@ data/claude-geometry-session-2026-12-13.md.
 12. McHenry Row — 39.271090, -76.599698 — E Fort Ave & Key Hwy (pin at the Fort Ave entrance; Whetstone Way runs south from Fort Ave between Key Hwy and Lawrence St). Served by: Banner, Cherry, 94
 13. MedStar Harbor Hospital — 39.251328, -76.614977 — S Hanover St at the hospital's mid-block NB stop (SB buses use Potee St / Hanover & Cherry Hill Rd). Served by: Cherry, Silver, 67
 14. Johns Hopkins Hospital — 39.295232, -76.594079 — Broadway & Orleans St (SW corner at Orleans St & N Wolfe St). Served by: none of the original six routes. Silver's "Hopkins" is the Johns Hopkins University Homewood campus, ~2.9 km north. CityLink Orange (added Dec 13, 2026) serves the hospital area via Broadway (Fayette St & Broadway). Nearest buses: 65 and 21 on Orleans St / Broadway; Blue line at Johns Hopkins Hospital station.
-17. Towson Town Center — Dulaney Valley Rd & Fairmount Ave, Towson (mall bus bay; street-snap at build time, coordinate to be verified). Served by: CityLink Green (terminus). Added Dec 13, 2026.
+17. Towson Town Center — 39.405950, -76.601240 — Dulaney Valley Rd & Fairmount Ave, Towson (geocoded intersection, mall bus bay). Served by: CityLink Green (terminus). Added Dec 13, 2026.
 15. Morgan State University — 39.341158, -76.587575 — Hillen Rd (west roadway) at the Silver terminal stop, ~80 m north of Havenwood Rd (the terminus is Hillen Rd at Havenwood Rd, NOT Cold Spring Ln & Hillen Rd). Served by: Silver (terminus)
 16. Sinai Hospital — 39.353545, -76.664359 — W Belvedere Ave at the 94 terminal stop on the Sinai side, ~70 m east of the Lanier Ave junction. Served by: 94 (terminus)
 
