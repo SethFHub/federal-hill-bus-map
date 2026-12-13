@@ -19,12 +19,13 @@ MTA Maryland:
   Charles St (NB), downtown, The Alameda / Loch Raven
 - LocalLink 67 — Downtown ↔ Marley Neck (Energy Pkwy), via Light St, Wells St,
   Hanover St, Cherry Hill Rd, Patapsco Ave, Hawkins Point, Fort Smallwood Rd
-- ExpressLink 164 — City Hall ↔ Riviera Beach, weekday commuter express,
-  stops at Light & Cross in Federal Hill
+- (ExpressLink 164 was discontinued by MTA in fall 2021 and is NOT mapped;
+  LocalLink 67 covers that corridor.)
 
 Charm City Circulator (free):
-- Purple — Federal Hill ↔ 33rd St, via Charles St (NB) and St. Paul / Light (SB);
-  Federal Hill stops: Cross Street Market, Ostend St, Fort Ave, West St, Henrietta St, Key Highway
+- Purple — Montgomery St ↔ 33rd St / Greenmount Ave, via Charles St (NB) and
+  St. Paul / Light (SB). Since June 23, 2024 it no longer runs south of
+  Montgomery St; the Cherry Route took over its Federal Hill stops.
 - Banner — Inner Harbor ↔ Fort McHenry, via Light St, Key Highway, Fort Ave
 - Cherry — Inner Harbor ↔ Cherry Hill, via Charles St, Light St, Fort Ave,
   Cromwell St, Cherry Hill Rd; serves MedStar Harbor Hospital, McHenry Row

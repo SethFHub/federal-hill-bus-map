@@ -3,7 +3,7 @@
 Each pin must sit ON its street/intersection at high zoom. "Served by" is what the
 map labels on the pin.
 
-1. Cross Street Market — on S Charles St at Cross St, Federal Hill. Served by: 94, Purple, Cherry
+1. Cross Street Market — on S Charles St at Cross St, Federal Hill. Served by: 94, Cherry (Purple stopped serving this stop June 23, 2024; Cherry took it over)
 2. Maryland Science Center — Key Highway at the Inner Harbor (601 Light St area). Served by: Banner, Purple
 3. American Visionary Art Museum — 800 Key Highway at Covington St. Served by: Banner
 4. Inner Harbor / Harborplace — Pratt St & Light St. Served by: Silver, Purple, Banner, Cherry

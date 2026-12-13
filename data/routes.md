@@ -24,16 +24,19 @@ Home base for the map: Cross St & Charles / Light, Federal Hill, Baltimore, MD 2
   Curtis Bay → Hawkins Point → Fort Smallwood Rd
 - Direction: NB via Charles St, SB via Light St
 
-## ExpressLink 164 (MTA)
-- Termini: City Hall (downtown) ↔ Riviera Beach
-- Weekday commuter express; Federal Hill stop: Light & Cross
-- Direction: NB via Charles St, SB via Light St
+## ExpressLink 164 (MTA) — DISCONTINUED, do not map
+- MTA discontinued Express BusLink 164 with the fall 2021 service changes
+  (confirmed on mta.maryland.gov: service resumed Aug 29, 2021 "with the
+  exception of the 164 which was discontinued"). It no longer exists.
+  LocalLink 67 covers the corridor. Removed from the map Dec 13, 2026.
 
 ## Circulator Purple (free)
-- Termini: Federal Hill (Fort Ave) ↔ 33rd St
+- Termini: Montgomery St (south, edge of Federal Hill) ↔ 33rd St / Greenmount Ave
+- CHANGED June 23, 2024: Purple no longer travels south of Montgomery Street.
+  Its old Federal Hill stops (Cross Street Market, Ostend, Fort Ave, West St,
+  Henrietta, Key Highway) are now served by the Cherry Route. Northern end was
+  extended east along 33rd St to Greenmount Ave the same day.
 - NB via Charles St, SB via St. Paul St / Light St
-- Federal Hill stops: Cross Street Market (333), Ostend St (334), Fort Ave (335),
-  West St (336), Henrietta St (337), Key Highway (338)
 - Via Inner Harbor, Mt. Vernon, Penn Station, Charles Village
 - Frequency: about every 13 minutes
 
