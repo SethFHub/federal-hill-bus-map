@@ -54,3 +54,22 @@ Home base for the map: Cross St & Charles / Light, Federal Hill, Baltimore, MD 2
 - Serves MedStar Harbor Hospital, Middle Branch Park, Port Covington,
   McHenry Row, Riverside Park, Federal Hill, Cross Street Market
 - Frequency: about every 20 minutes
+
+## CityLink Green (MTA) — added Dec 13, 2026 at Seth's request
+- Termini: Inner Harbor (Charles St & Camden St) ↔ Towson Town Center
+- Path NB: Charles St (Camden, Pratt, Redwood, Fayette, Lexington, Mt. Vernon Pl,
+  Penn Station) → North Ave → Homewood Ave → Kirk Ave → The Alameda →
+  Loch Raven Blvd → Taylor Ave → Goucher Blvd → Joppa Rd → Towson
+- Direction: NB via Charles St, SB via St. Paul St downtown
+- Shares the Charles St spine with Purple and Silver from Camden St to North Ave
+
+## CityLink Orange (MTA) — added Dec 13, 2026 at Seth's request
+- Termini: West Baltimore MARC Station ↔ Essex (Fox Ridge, Bayner Rd & Sandalwood Rd)
+- Path EB: Mulberry St → Baltimore St through downtown (Paca, Eutaw, Charles St,
+  Calvert, President) → Central Ave → Fayette St (Broadway) → Highland Ave →
+  Eastern Ave → Old Eastern Ave → Middleborough Rd → Essex
+- Direction: EB via Baltimore St, WB via Fayette St downtown; Mulberry/Fayette
+  one-way pair on the west side
+- Crosstown line: it crosses Charles St at Baltimore St rather than running on
+  Charles/Light; it is also one of the lines serving the Johns Hopkins Hospital
+  area (Fayette St & Broadway)
